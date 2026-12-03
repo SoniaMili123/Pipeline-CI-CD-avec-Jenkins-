@@ -30,3 +30,6 @@ logs/
 # Operating system
 .DS_Store
 Thumbs.db
+
+#le secret de l'agent java
+JENKINS/.env.jenkins
